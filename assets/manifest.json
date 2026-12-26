@@ -1,0 +1,675 @@
+{
+ "note": "Third-party art shipped in the scenery. docs/ASSET_CREDITS.md is generated from this file by tools/env/credits.py. Everything else in the scenery is original work made for MeltyPals.",
+ "assets": [
+  {
+   "title": "CC0 - Honey Pot",
+   "author": "plaggy",
+   "authorUrl": "https://sketchfab.com/plaggy",
+   "source": "https://sketchfab.com/3d-models/cc0-honey-pot-395e2fe5fb2f46b38295e9af281ea01d",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"CC0 - Honey Pot\" by plaggy, licensed under CC BY 4.0",
+   "worlds": [
+    "liquid"
+   ],
+   "use": "honey pot",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced.",
+   "original": "cc0_-_honey_pot",
+   "files": [
+    "public/assets/environments/liquid.glb",
+    "public/assets/textures/liquid.webp"
+   ]
+  },
+  {
+   "title": "CC0 - Honey Dipper",
+   "author": "plaggy",
+   "authorUrl": "https://sketchfab.com/plaggy",
+   "source": "https://sketchfab.com/3d-models/cc0-honey-dipper-162373021f9147dea70043fc0521b0fe",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"CC0 - Honey Dipper\" by plaggy, licensed under CC BY 4.0",
+   "worlds": [
+    "liquid"
+   ],
+   "use": "honey dipper",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced.",
+   "original": "cc0_-_honey_dipper",
+   "files": [
+    "public/assets/environments/liquid.glb",
+    "public/assets/textures/liquid.webp"
+   ]
+  },
+  {
+   "title": "jello cake",
+   "author": "Cookies and Cream",
+   "authorUrl": "https://sketchfab.com/Polybyheart",
+   "source": "https://sketchfab.com/3d-models/jello-cake-ea432d653512495c9fee04e898ae0379",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"jello cake\" by Cookies and Cream, licensed under CC BY 4.0",
+   "worlds": [
+    "liquid"
+   ],
+   "use": "jelly",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced, texture resampled to 128 px and packed into the world atlas.",
+   "original": "jello_cake",
+   "files": [
+    "public/assets/environments/liquid.glb",
+    "public/assets/textures/liquid.webp"
+   ]
+  },
+  {
+   "title": "low poly cupcakes",
+   "author": "Cookies and Cream",
+   "authorUrl": "https://sketchfab.com/Polybyheart",
+   "source": "https://sketchfab.com/3d-models/low-poly-cupcakes-d614e5022b874ce0b0819f1f9ff218c5",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"low poly cupcakes\" by Cookies and Cream, licensed under CC BY 4.0",
+   "worlds": [
+    "liquid"
+   ],
+   "use": "three cupcakes",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced; three of the cakes used, texture resampled to 128 px and packed into the world atlas.",
+   "original": "low_poly_cupcakes",
+   "files": [
+    "public/assets/environments/liquid.glb",
+    "public/assets/textures/liquid.webp"
+   ]
+  },
+  {
+   "title": "Stylised Picnic Prop Set",
+   "author": "NoodleBaguette",
+   "authorUrl": "https://sketchfab.com/NoodleBaguette",
+   "source": "https://sketchfab.com/3d-models/stylised-picnic-prop-set-041e1e8a86f34ef39fea8d3eba799889",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Stylised Picnic Prop Set\" by NoodleBaguette, licensed under CC BY 4.0",
+   "worlds": [
+    "liquid",
+    "particle"
+   ],
+   "use": "cake, cake slice, sandwich, fruit, basket, blanket",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced; separate pieces taken from the set, texture resampled to up to 256 px and packed into the world atlas.",
+   "original": "stylised_picnic_prop_set",
+   "files": [
+    "public/assets/environments/liquid.glb",
+    "public/assets/textures/liquid.webp",
+    "public/assets/environments/particle.glb",
+    "public/assets/textures/particle.webp"
+   ]
+  },
+  {
+   "title": "Wooden Alphabet Blocks",
+   "author": "Cherryvania",
+   "authorUrl": "https://sketchfab.com/mikequeen123",
+   "source": "https://sketchfab.com/3d-models/wooden-alphabet-blocks-5f8dfddbbc7d468784ca014378f7e5fe",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Wooden Alphabet Blocks\" by Cherryvania, licensed under CC BY 4.0",
+   "worlds": [
+    "gravity"
+   ],
+   "use": "letter blocks",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced; seven of the letters used, texture resampled to up to 256 px and packed into the world atlas.",
+   "original": "wooden_alphabet_blocks",
+   "files": [
+    "public/assets/environments/gravity.glb",
+    "public/assets/textures/gravity.webp"
+   ]
+  },
+  {
+   "title": "Teddy bears",
+   "author": "hectopod",
+   "authorUrl": "https://sketchfab.com/hectopod",
+   "source": "https://sketchfab.com/3d-models/teddy-bears-e84b12b4ac20402aaf4d40f2219cd0e2",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Teddy bears\" by hectopod, licensed under CC BY 4.0",
+   "worlds": [
+    "gravity"
+   ],
+   "use": "sitting teddy",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced; one bear used, texture resampled to up to 256 px and packed into the world atlas.",
+   "original": "teddy_bears",
+   "files": [
+    "public/assets/environments/gravity.glb",
+    "public/assets/textures/gravity.webp"
+   ]
+  },
+  {
+   "title": "Low-Poly Toy Pack (Teddy Bear & Rubber Duck)",
+   "author": "Renend Studio",
+   "authorUrl": "https://sketchfab.com/murattd3v",
+   "source": "https://sketchfab.com/3d-models/low-poly-toy-pack-teddy-bear-rubber-duck-af885d4dd3514cc09ad6bdd446d2888c",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Low-Poly Toy Pack (Teddy Bear & Rubber Duck)\" by Renend Studio, licensed under CC BY 4.0",
+   "worlds": [
+    "gravity"
+   ],
+   "use": "brown bear",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced; the bear used, the duck left out.",
+   "original": "low-poly_toy_pack_teddy_bear__rubber_duck",
+   "files": [
+    "public/assets/environments/gravity.glb",
+    "public/assets/textures/gravity.webp"
+   ]
+  },
+  {
+   "title": "Llama Plushie",
+   "author": "Jackal04",
+   "authorUrl": "https://sketchfab.com/Jackal04",
+   "source": "https://sketchfab.com/3d-models/llama-plushie-940e2e9cd5004427954c74c0cfbb394d",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Llama Plushie\" by Jackal04, licensed under CC BY 4.0",
+   "worlds": [
+    "gravity"
+   ],
+   "use": "llama",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced.",
+   "original": "llama_plushie",
+   "files": [
+    "public/assets/environments/gravity.glb",
+    "public/assets/textures/gravity.webp"
+   ]
+  },
+  {
+   "title": "Stylized Toy Train",
+   "author": "Sasha.Vladyka",
+   "authorUrl": "https://sketchfab.com/Sasha.Vladyka",
+   "source": "https://sketchfab.com/3d-models/stylized-toy-train-7e6c696592ee4cb3b7fab42325420079",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Stylized Toy Train\" by Sasha.Vladyka, licensed under CC BY 4.0",
+   "worlds": [
+    "gravity"
+   ],
+   "use": "engine and wagon that drive round the track",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced; engine and wagon separated so they can move, texture resampled to 512 px and packed into the world atlas.",
+   "original": "stylized_toy_train",
+   "files": [
+    "public/assets/environments/gravity.glb",
+    "public/assets/textures/gravity.webp"
+   ]
+  },
+  {
+   "title": "Wooden Toy Car game-ready asset",
+   "author": "Dominik Biały",
+   "authorUrl": "https://sketchfab.com/crazyyuan",
+   "source": "https://sketchfab.com/3d-models/wooden-toy-car-game-ready-asset-1d34b5c11aea432096574ba2bcb826d2",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Wooden Toy Car game-ready asset\" by Dominik Biały, licensed under CC BY 4.0",
+   "worlds": [
+    "gravity"
+   ],
+   "use": "wooden car",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced.",
+   "original": "wooden_toy_car_game-ready_asset",
+   "files": [
+    "public/assets/environments/gravity.glb",
+    "public/assets/textures/gravity.webp"
+   ]
+  },
+  {
+   "title": "Stylized Flowers and Dandelions",
+   "author": "Nadia du Preez",
+   "authorUrl": "https://sketchfab.com/Octoprobz",
+   "source": "https://sketchfab.com/3d-models/stylized-flowers-and-dandelions-bffdeb9b066c43ac9456d9899e37d509",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Stylized Flowers and Dandelions\" by Nadia du Preez, licensed under CC BY 4.0",
+   "worlds": [
+    "particle"
+   ],
+   "use": "dandelions and yellow flowers",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced; plants separated.",
+   "original": "stylized_flowers_and_dandelions",
+   "files": [
+    "public/assets/environments/particle.glb",
+    "public/assets/textures/particle.webp"
+   ]
+  },
+  {
+   "title": "Cartoon fallen tree",
+   "author": "neon_dust",
+   "authorUrl": "https://sketchfab.com/h_miller",
+   "source": "https://sketchfab.com/3d-models/cartoon-fallen-tree-85be5e12759d460cb5f1f0d7a4c109b6",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Cartoon fallen tree\" by neon_dust, licensed under CC BY 4.0",
+   "worlds": [
+    "particle",
+    "light"
+   ],
+   "use": "fallen log",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced; one part removed, texture resampled to 128 to 256 px and packed into the world atlas.",
+   "original": "cartoon_fallen_tree",
+   "files": [
+    "public/assets/environments/particle.glb",
+    "public/assets/textures/particle.webp",
+    "public/assets/environments/light.glb",
+    "public/assets/textures/light.webp"
+   ]
+  },
+  {
+   "title": "Windmill Stylized",
+   "author": "_Alexandr",
+   "authorUrl": "https://sketchfab.com/a_l_e_x_a_n_d_e_r",
+   "source": "https://sketchfab.com/3d-models/windmill-stylized-a7780e3667954bbf97bb619cb8a3e272",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Windmill Stylized\" by _Alexandr, licensed under CC BY 4.0",
+   "worlds": [
+    "particle"
+   ],
+   "use": "windmill",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced; sails separated so they turn, texture resampled to 256 px and packed into the world atlas.",
+   "original": "windmill_stylized",
+   "files": [
+    "public/assets/environments/particle.glb",
+    "public/assets/textures/particle.webp"
+   ]
+  },
+  {
+   "title": "Cactus | Pack",
+   "author": "Erroratten",
+   "authorUrl": "https://sketchfab.com/erroratten",
+   "source": "https://sketchfab.com/3d-models/cactus-pack-588596f1601d48e6ad4cb24b31c3f33c",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Cactus | Pack\" by Erroratten, licensed under CC BY 4.0",
+   "worlds": [
+    "marble"
+   ],
+   "use": "tall cactus",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced; one cactus used.",
+   "original": "cactus__pack",
+   "files": [
+    "public/assets/environments/marble.glb",
+    "public/assets/textures/marble.webp"
+   ]
+  },
+  {
+   "title": "Cartoony Rubber Ducky",
+   "author": "Xabier Garcia",
+   "authorUrl": "https://sketchfab.com/XabS11",
+   "source": "https://sketchfab.com/3d-models/cartoony-rubber-ducky-8a6e661916b74f9caa1c20dd6fdf77ad",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Cartoony Rubber Ducky\" by Xabier Garcia, licensed under CC BY 4.0",
+   "worlds": [
+    "bubble"
+   ],
+   "use": "bath duck",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced.",
+   "original": "cartoony_rubber_ducky",
+   "files": [
+    "public/assets/environments/bubble.glb",
+    "public/assets/textures/bubble.webp"
+   ]
+  },
+  {
+   "title": "Cartoon Crab (Animated)",
+   "author": "Jungle Jim",
+   "authorUrl": "https://sketchfab.com/jungle_jim",
+   "source": "https://sketchfab.com/3d-models/cartoon-crab-animated-5bb75116e37d475abce48c9bb2d5a305",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Cartoon Crab (Animated)\" by Jungle Jim, licensed under CC BY 4.0",
+   "worlds": [
+    "bubble"
+   ],
+   "use": "crab",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced; animation removed, texture resampled to 256 px and packed into the world atlas.",
+   "original": "cartoon_crab_animated",
+   "files": [
+    "public/assets/environments/bubble.glb",
+    "public/assets/textures/bubble.webp"
+   ]
+  },
+  {
+   "title": "Starfish",
+   "author": "giga",
+   "authorUrl": "https://sketchfab.com/gits3d",
+   "source": "https://sketchfab.com/3d-models/starfish-503de69b733146f6b9cc4da6a7c4e3d4",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Starfish\" by giga, licensed under CC BY 4.0",
+   "worlds": [
+    "bubble"
+   ],
+   "use": "starfish",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced, texture resampled to 128 px and packed into the world atlas.",
+   "original": "starfish",
+   "files": [
+    "public/assets/environments/bubble.glb",
+    "public/assets/textures/bubble.webp"
+   ]
+  },
+  {
+   "title": "Lily pad and Lotus flower",
+   "author": "Evie <3",
+   "authorUrl": "https://sketchfab.com/3vblvck3",
+   "source": "https://sketchfab.com/3d-models/lily-pad-and-lotus-flower-30ec9edca36f49ee91ce0773e545bac8",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Lily pad and Lotus flower\" by Evie <3, licensed under CC BY 4.0",
+   "worlds": [
+    "bubble"
+   ],
+   "use": "lotus flower",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced; only the flower used, the pad is our own.",
+   "original": "lily_pad_and_lotus_flower",
+   "files": [
+    "public/assets/environments/bubble.glb",
+    "public/assets/textures/bubble.webp"
+   ]
+  },
+  {
+   "title": "Stylized Mushrooms collection",
+   "author": "RichardNoren3D",
+   "authorUrl": "https://sketchfab.com/RichardNoren3D",
+   "source": "https://sketchfab.com/3d-models/stylized-mushrooms-collection-b2b6da58a8ee4bbb890cace600d596e3",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Stylized Mushrooms collection\" by RichardNoren3D, licensed under CC BY 4.0",
+   "worlds": [
+    "light"
+   ],
+   "use": "three clumps of mushrooms",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced; clumps separated, texture resampled to 512 px and packed into the world atlas.",
+   "original": "stylized_mushrooms_collection",
+   "files": [
+    "public/assets/environments/light.glb",
+    "public/assets/textures/light.webp"
+   ]
+  },
+  {
+   "title": "Robot Toy",
+   "author": "Matt LeMoine",
+   "authorUrl": "https://sketchfab.com/Matt_LeMoine",
+   "source": "https://sketchfab.com/3d-models/robot-toy-8dfebb55289c41a99593ccc678bcafd4",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Robot Toy\" by Matt LeMoine, licensed under CC BY 4.0",
+   "worlds": [
+    "magnet"
+   ],
+   "use": "tin robot",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced; one stray part removed, texture resampled to 512 px and packed into the world atlas.",
+   "original": "robot_toy",
+   "files": [
+    "public/assets/environments/magnet.glb",
+    "public/assets/textures/magnet.webp"
+   ]
+  },
+  {
+   "title": "Fancy Gramophone",
+   "author": "Jamie McFarlane",
+   "authorUrl": "https://sketchfab.com/jamiemcfarlane",
+   "source": "https://sketchfab.com/3d-models/fancy-gramophone-d523fdd39afd4a7db6bbb5ba0d2a8064",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Fancy Gramophone\" by Jamie McFarlane, licensed under CC BY 4.0",
+   "worlds": [
+    "magnet"
+   ],
+   "use": "gramophone",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced; brightened, texture resampled to 512 px and packed into the world atlas.",
+   "original": "fancy_gramophone",
+   "files": [
+    "public/assets/environments/magnet.glb",
+    "public/assets/textures/magnet.webp"
+   ]
+  },
+  {
+   "title": "Stylized WW1 Plane",
+   "author": "AntijnvanderGun",
+   "authorUrl": "https://sketchfab.com/AntijnvanderGun",
+   "source": "https://sketchfab.com/3d-models/stylized-ww1-plane-c4edeb0e410f46e8a4db320879f0a1db",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Stylized WW1 Plane\" by AntijnvanderGun, licensed under CC BY 4.0",
+   "worlds": [
+    "magnet"
+   ],
+   "use": "toy plane on a thread",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced; armament, blur disc and markings removed, thread added, texture resampled to 256 px and packed into the world atlas.",
+   "original": "stylized_ww1_plane",
+   "files": [
+    "public/assets/environments/magnet.glb",
+    "public/assets/textures/magnet.webp"
+   ]
+  },
+  {
+   "title": "Kawaii Cactus",
+   "author": "Joel Bennett",
+   "authorUrl": "https://sketchfab.com/jcbenne",
+   "source": "https://sketchfab.com/3d-models/kawaii-cactus-9e575c09bd734240bf27b9d88e55bd7a",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Kawaii Cactus\" by Joel Bennett, licensed under CC BY 4.0",
+   "worlds": [
+    "magnet"
+   ],
+   "use": "potted cactus",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced.",
+   "original": "kawaii_cactus",
+   "files": [
+    "public/assets/environments/magnet.glb",
+    "public/assets/textures/magnet.webp"
+   ]
+  },
+  {
+   "title": "Cauldron",
+   "author": "Jordan Cameron",
+   "authorUrl": "https://sketchfab.com/jordanacam",
+   "source": "https://sketchfab.com/3d-models/cauldron-af4c28d367da4866b5d3c4ede7a7c777",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Cauldron\" by Jordan Cameron, licensed under CC BY 4.0",
+   "worlds": [
+    "slime"
+   ],
+   "use": "cauldron",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced; pot only, painted teal, slime added.",
+   "original": "cauldron",
+   "files": [
+    "public/assets/environments/slime.glb",
+    "public/assets/textures/slime.webp"
+   ]
+  },
+  {
+   "title": "Stylized Foliage",
+   "author": "soidev",
+   "authorUrl": "https://sketchfab.com/soidev",
+   "source": "https://sketchfab.com/3d-models/stylized-foliage-29120d6ee48843319a4a215fcee071a3",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Stylized Foliage\" by soidev, licensed under CC BY 4.0",
+   "worlds": [
+    "sound"
+   ],
+   "use": "flowers and ferns",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced; plants separated, texture resampled to up to 256 px and packed into the world atlas.",
+   "original": "stylized_foliage",
+   "files": [
+    "public/assets/environments/sound.glb",
+    "public/assets/textures/sound.webp"
+   ]
+  },
+  {
+   "title": "Snail stylized uWu",
+   "author": "Kyyy_24",
+   "authorUrl": "https://sketchfab.com/luckyardrianto27",
+   "source": "https://sketchfab.com/3d-models/snail-stylized-uwu-2b1b14acb479488785fa7e3f09a474b7",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Snail stylized uWu\" by Kyyy_24, licensed under CC BY 4.0",
+   "worlds": [
+    "sound"
+   ],
+   "use": "snail",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced, texture resampled to 256 px and packed into the world atlas.",
+   "original": "snail_stylized_uwu",
+   "files": [
+    "public/assets/environments/sound.glb",
+    "public/assets/textures/sound.webp"
+   ]
+  },
+  {
+   "title": "Stylized Fountain",
+   "author": "Kesenkai",
+   "authorUrl": "https://sketchfab.com/kesenkai",
+   "source": "https://sketchfab.com/3d-models/stylized-fountain-959f5011bcdd4a8c8700d6830824d1e1",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Stylized Fountain\" by Kesenkai, licensed under CC BY 4.0",
+   "worlds": [
+    "sound"
+   ],
+   "use": "wall fountain",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced, texture resampled to 256 px and packed into the world atlas.",
+   "original": "stylized_fountain",
+   "files": [
+    "public/assets/environments/sound.glb",
+    "public/assets/textures/sound.webp"
+   ]
+  },
+  {
+   "title": "Luxurious Birdhouse",
+   "author": "Incg5764",
+   "authorUrl": "https://sketchfab.com/incg5764",
+   "source": "https://sketchfab.com/3d-models/luxurious-birdhouse-1509e3ba42da4070a02527b7785426d1",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Luxurious Birdhouse\" by Incg5764, licensed under CC BY 4.0",
+   "worlds": [
+    "sound"
+   ],
+   "use": "birdhouse",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced; pole added, texture resampled to 256 px and packed into the world atlas.",
+   "original": "luxurious_birdhouse",
+   "files": [
+    "public/assets/environments/sound.glb",
+    "public/assets/textures/sound.webp"
+   ]
+  },
+  {
+   "title": "Stylized Rocket",
+   "author": "Saeed Safikhani",
+   "authorUrl": "https://sketchfab.com/saiedbaran",
+   "source": "https://sketchfab.com/3d-models/stylized-rocket-c76e1ea0c70d4d2f99d66413508779ae",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Stylized Rocket\" by Saeed Safikhani, licensed under CC BY 4.0",
+   "worlds": [
+    "cosmic"
+   ],
+   "use": "rocket",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced.",
+   "original": "stylized_rocket",
+   "files": [
+    "public/assets/environments/cosmic.glb",
+    "public/assets/textures/cosmic.webp"
+   ]
+  },
+  {
+   "title": "Stylized telescope",
+   "author": "Aartee",
+   "authorUrl": "https://sketchfab.com/Aartee",
+   "source": "https://sketchfab.com/3d-models/stylized-telescope-f6cb6b9adfcc4814881e6e6b23382288",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "\"Stylized telescope\" by Aartee, licensed under CC BY 4.0",
+   "worlds": [
+    "cosmic"
+   ],
+   "use": "telescope",
+   "modified": "Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced.",
+   "original": "stylized_telescope",
+   "files": [
+    "public/assets/environments/cosmic.glb",
+    "public/assets/textures/cosmic.webp"
+   ]
+  },
+  {
+   "title": "KayKit: Furniture Bits 1.0",
+   "author": "Kay Lousberg",
+   "authorUrl": "https://www.kaylousberg.com",
+   "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0",
+   "license": "CC0 1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "KayKit: Furniture Bits 1.0 by Kay Lousberg, CC0 1.0 (credit not required, given with thanks)",
+   "worlds": [
+    "gravity",
+    "magnet"
+   ],
+   "use": "book set, pillow",
+   "modified": "A few models taken from the pack. Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced, edges softened.",
+   "original": [
+    "book_set",
+    "pillow_A"
+   ],
+   "files": [
+    "public/assets/environments/gravity.glb",
+    "public/assets/textures/gravity.webp",
+    "public/assets/environments/magnet.glb",
+    "public/assets/textures/magnet.webp"
+   ]
+  },
+  {
+   "title": "KayKit: Medieval Hexagon Pack 1.0",
+   "author": "Kay Lousberg",
+   "authorUrl": "https://www.kaylousberg.com",
+   "source": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+   "license": "CC0 1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "KayKit: Medieval Hexagon Pack 1.0 by Kay Lousberg, CC0 1.0 (credit not required, given with thanks)",
+   "worlds": [
+    "particle",
+    "bubble"
+   ],
+   "use": "cottage, wheelbarrow, bulrushes",
+   "modified": "A few models taken from the pack. Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced, edges softened.",
+   "original": [
+    "building_home_A_yellow",
+    "wheelbarrow",
+    "waterplant_C"
+   ],
+   "files": [
+    "public/assets/environments/particle.glb",
+    "public/assets/textures/particle.webp",
+    "public/assets/environments/bubble.glb",
+    "public/assets/textures/bubble.webp"
+   ]
+  },
+  {
+   "title": "KayKit: Space Base Bits 1.0",
+   "author": "Kay Lousberg",
+   "authorUrl": "https://www.kaylousberg.com",
+   "source": "https://github.com/KayKit-Game-Assets/KayKit-Space-Base-Bits-1.0",
+   "license": "CC0 1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution": "KayKit: Space Base Bits 1.0 by Kay Lousberg, CC0 1.0 (credit not required, given with thanks)",
+   "worlds": [
+    "cosmic"
+   ],
+   "use": "lander, rover, solar panels, containers",
+   "modified": "A few models taken from the pack. Recoloured to the game palette, triangle count reduced, normals and soft shading (ambient occlusion) baked in, material properties replaced, edges softened.",
+   "original": [
+    "lander_B",
+    "spacetruck",
+    "roofmodule_solarpanels",
+    "containers_A"
+   ],
+   "files": [
+    "public/assets/environments/cosmic.glb",
+    "public/assets/textures/cosmic.webp"
+   ]
+  }
+ ]
+}
